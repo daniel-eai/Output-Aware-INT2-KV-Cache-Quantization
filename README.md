@@ -1,9 +1,13 @@
-# Output-Aware Rotation for INT2 KV-Cache Quantization
+# [AAAI 2027] Output-Aware Rotation for INT2 KV-Cache Quantization 
+
+<img width="auto" height="252" alt="aaaaa" src="https://github.com/user-attachments/assets/82850a73-0fb0-4d8d-9958-4e921efa69a0" />
 
 This is the official implementation of **OptR: Output-Aware Rotation for INT2
 KV-Cache Quantization**. The repository contains calibration, serving, and
 evaluation code for Qwen3-4B-Thinking-2507, Qwen3-8B, and
 Phi-4-reasoning-plus.
+
+**🎉 Update: This paper has been accepted to AAAI 2027 Main Technical Track!**
 
 ## Overview
 
